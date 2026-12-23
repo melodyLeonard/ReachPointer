@@ -1,0 +1,17 @@
+.DS_Store
+*.app/
+.build/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.log
+*.jsonl
+*.mov
+*.mp4
+*.p12
+*.pem
+*.key
+.env*
+__pycache__/
+.update.*

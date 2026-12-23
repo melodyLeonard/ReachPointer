@@ -1,0 +1,10 @@
+GazeTR-Hybrid — Gaze Estimation using Transformer, Yihua Cheng and Feng Lu, ICPR 2022
+https://github.com/yihuacheng/GazeTR
+ETH-XGaze pretrained checkpoint from the authors' README
+https://drive.google.com/file/d/1WEiKZ8Ga0foNmxM7xFabI4D5ajThWAWj/view
+The upstream repository lists CC BY-NC-SA 4.0. For noncommercial use.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Reach Pointer's adaptation exports a fixed-size BGR input with the two gaze
+outputs and the final 32-channel token in a Core ML package. Converted model
+provided under the same CC BY-NC-SA 4.0 terms. No endorsement implied.
+The differential regression and passive learning code are separate from that model.
