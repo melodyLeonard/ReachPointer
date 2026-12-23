@@ -9,5 +9,7 @@ mkdir -p "$app/Contents/Resources"
 xcrun coremlcompiler compile Iris.mlmodel "$app/Contents/Resources" >/dev/null
 xcrun coremlcompiler compile GazeTR.mlpackage "$app/Contents/Resources" >/dev/null
 cp GazeTR-NOTICE MediaPipe-LICENSE "$app/Contents/Resources/"
+mkdir -p "$app/Contents/Resources"
+cp Artwork/AppIcon.icns "$app/Contents/Resources/"
 codesign --force --sign - "$app"
 codesign --verify --strict "$app"

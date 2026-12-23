@@ -1,3 +1,5 @@
+<img src="Artwork/AppIcon.png" width="104" alt="">
+
 # Reach Pointer
 
 Control the macOS pointer with your eyes, your hand or both. Look toward a target to cover a large distance, then use a small palm movement to line up a click. Practice mode lets you try gestures without moving the system pointer.

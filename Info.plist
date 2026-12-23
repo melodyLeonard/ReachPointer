@@ -2,6 +2,7 @@
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>local.reachpointer.mac</string>
 <key>CFBundleName</key><string>Reach Pointer</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
 <key>CFBundleExecutable</key><string>ReachPointer</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleVersion</key><string>1</string>
